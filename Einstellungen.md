@@ -1,17 +1,15 @@
-# Einstellungen
-
-## Generell
+# Generell
 
 _Inhalt in Kürze verfügbar_
 
-## Eingabe
+# Eingabe
 
 _Inhalt in Kürze verfügbar_
 
-## Ausgabe
+# Ausgabe
 
 _Inhalt in Kürze verfügbar_
 
-## Berechnung
+# Berechnung
 
 _Inhalt in Kürze verfügbar_
