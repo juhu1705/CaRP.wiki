@@ -1,0 +1,21 @@
+# Erklärvideo
+
+[Erklärvideo](/juhu1705/CaRP/releases/download/v1.0.0/Tutorial.CaRP-Assigner.final.mp4)
+
+# Bedienungsanleitung des CaRP-Assigners
+
+## Das Importieren von Daten
+
+_Inhalt in Kürze verfügbar_
+
+## Das Exportieren der Verteilung
+
+_Inhalt in Kürze verfügbar_
+
+## Das Bearbeiten importierter Daten
+
+_Inhalt in Kürze verfügbar_
+
+## Das Bearbeiten verteilter Daten
+
+_Inhalt in Kürze verfügbar_
