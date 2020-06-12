@@ -2,7 +2,7 @@
 
 Der CaRP-Assigner (Course and research paper assigner zu Deutsch Kurs und Facharbeitszuweiser) ist ein Programm zur Kurszuweisung von Schülern in die von ihnen nach prioritäten geordneten Kurse.
 
-Inhalte:
+Das Programm verwendet einen randomisiert-heuristischen Algorithmus zur Zuweisung der Kurse.
 
 
 
