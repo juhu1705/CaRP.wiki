@@ -55,12 +55,6 @@
 <td>Eingeschaltet</td>
 </tr>
 <tr>
-<td>Eingabe Pfad</td>
-<td>Der Dateipfad, aus dem die Eingabedatei gelesen werden soll.</td>
-<td>String</td>
-<td></td>
-</tr>
-<tr>
 <td>Ignorier Kennzeichnung</td>
 <td>Diese Kennzeichnung weißt einem Schüler dem Projektkurs zu und sorgt dadurch dafür, dass dieser in der Berechnung zwar aufgeführt aber nicht beachtet wird. Durch ein `|` können hier auch mehrere unterschiedliche Kennzeichnungen verwendet werden. Will man also `@PJK` und `PJK` als Ignorier Kennzeichnung erlauben, muss man hier folgendes Eintragen: `@PJK|PJK`.</td>
 <td>String</td>
@@ -127,18 +121,6 @@ __Für weitere Informationen zu den Kennzeichnungen betrachten sie bitte die zur
 <td>Wenn aktiviert werden die Schüler in der Kurs-Schüler Tabelle zunächst mit dem Vornamen und dann mit dem Nachnamen aufgeführt.</td>
 <td>Boolean</td>
 <td>Ausgeschaltet</td>
-</tr>
-<tr>
-<td>File Typ des Ausgabepfades</td>
-<td>Der Dateityp in den Exportiert werden soll. (Dieser Wert sollten wenn möglich nur über die Eingabe/Ausgabe Seite verändert werden. Nur im Notfall wird eine Veränderung dieses Wertes in den Einstellungen empfolen!)</td>
-<td>String</td>
-<td>.xlsx</td>
-</tr>
-<tr>
-<td>Ausgabeordner</td>
-<td>Der Ausgabeordner in den die Daten exportiert werden. (Dieser Wert sollten wenn möglich nur über die Eingabe/Ausgabe Seite verändert werden. Nur im Notfall wird eine Veränderung dieses Wertes in den Einstellungen empfolen!)</td>
-<td>String</td>
-<td>user_home/.CaRP/</td>
 </tr>
 <tr>
 <td>Kurs-Überschrift</td>
