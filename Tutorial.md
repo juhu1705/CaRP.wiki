@@ -18,12 +18,19 @@ __Wichtig: Wird die Tabellenbennenung benutzt, so muss direkt in der ersten Spal
 Schüler:
 Wird zunächst die [Schüler Kennzeichnung](https://github.com/juhu1705/CaRP/wiki/Einstellungen) genutzt werden die folgenden Werte als Schüler eingelesen. Dabei gilt folgende Reinfolge:
 
+
 Zeile 1: Kennzeichnung
+
 Zeile 2: Nachname
+
 Zeile 3: Vorname
+
 für alle folgenden Zeilen gilt folgendes:
+
 Zeile 4: Wunschfach
+
 Zeile 5: Wunschlehrer
+
 
 __Wichtig: Hier werden immer zwei Zeilen als eine Wunsch-Lehrer-Fachkombination gelesen. Es können beliebig viele Wunsch-Lehrer-Fachkombination angegeben werden. Zur Verteilung werden jedoch nur die hinterlegten Wunsch-Lehrer-Fachkombinationen genutzt, die von der Priorität erlaubt sind. Die Kombinationen werden Prioritätsaufsteigend eingelesen.__
 
@@ -31,9 +38,13 @@ _Die maximal erlaubte Priorität können sie unter den Eingabeeinstellungen als 
 
 Wird zunächst die [Lehrer Kennzeichnung](https://github.com/juhu1705/CaRP/wiki/Einstellungen) genutzt werden die folgenden Werte als Lehrer eingelesen. Dabei gilt folgende Reinfolge:
 
+
 Zeile 1: Fach
+
 Zeile 2: Lehrer
+
 Zeile 3: Individuelle maximale Anzahl an Schülern für diesen Kurs.
+
 
 _Hinweis: Jeder Kurs der beim Einlesen der Schüler als Kurs eines Schülers angegeben wird, wird auch automatisch erstellt. Dabei entspricht die maximale Anzahl an Schülern für diesen Kurs dann der in den Einstellungen angegebenen maximalen Anzahl an Schülern. Es empfielt sich daher nur Kurse mit abweichender gewünschter maximaler Schüleranzahl auf diese weise anzugeben._
 
@@ -51,7 +62,12 @@ Um den Verteilungsprozess zu starten sind nur wenige Schritte notwendig. Im Fens
 
 ## Das Exportieren der Verteilung
 
-_Inhalt in Kürze verfügbar_
+Die Verteilung kann in die oben bereits angegebenen Tabellenformate ".xls", ".xlsx" und ".csv" exportiert werden. Dabei werden die unter [Einstellungen](https://github.com/juhu1705/CaRP/wiki/Einstellungen) erklärten formatierungen bei der Ausgabe beachtet.
+
+Zunächst muss ein Ausgabepfad ausgewählt werden, in den die Datei exportiert wird. Betätigen Sie den Knopf "Suche" im Verteilungsfenster. Wählen sie dann den gewünschten Ausgabepfad aus. Dannach müssen Sie noch das gewünschte Dateiformat auswählen. Dies finden Sie in der gleichen Spalte ganz rechts. Wenn Sie ihren Ordner und ein Ausgabeformat ausgewählt haben, können Sie über den Knopf "Exportiere Verteilung" die Verteilung exportieren lassen.
+
+In dem Ordner finden Sie nun die Datei mit Zeitstempel im gewünschten Format, eine Logdatei und eine ".carp" Datei, die Sie mit dem CaRP - Assigner jederzeit wieder öffnen können.
+
 
 ## Das Bearbeiten importierter Daten
 
