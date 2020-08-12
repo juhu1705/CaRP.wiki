@@ -9,6 +9,8 @@ _Video ist für Version 1.0.0. Funktionen für neuere Versionen werden bald sepe
 
 Das importieren von Daten ist über Tabellen in den Formaten ".xls" (Excel 97-2003-Arbeitsmappe), ".xlsx" (Excel-Arbeitsmappe) und ".csv" (Trennzeichen getrennt) möglich.
 
+### Eingabedatei erstellen
+
 Diese Tabellen werden Zeilenweise von dem Programm ausgewehrtet. Dabei gibt entweder die Tabellenbenennung, oder die erste Spalte an, ob die Spalte als Schüler oder als Lehrer zu interpretieren ist.
 
 __Wichtig: Wird die Tabellenbennenung benutzt, so muss direkt in der ersten Spalte mit den Werten nach nachfolgender Reinfolge begonnen werden.__
@@ -36,6 +38,10 @@ Zeile 3: Individuelle maximale Anzahl an Schülern für diesen Kurs.
 _Hinweis: Jeder Kurs der beim Einlesen der Schüler als Kurs eines Schülers angegeben wird, wird auch automatisch erstellt. Dabei entspricht die maximale Anzahl an Schülern für diesen Kurs dann der in den Einstellungen angegebenen maximalen Anzahl an Schülern. Es empfielt sich daher nur Kurse mit abweichender gewünschter maximaler Schüleranzahl auf diese weise anzugeben._
 
 __Information: Eine Beispieleingabedatei mit weiteren Erklärungen finden sie hier: [Beispieleingabedatei](https://github.com/juhu1705/CaRP/releases/download/v1.0.1/Beispieleingabedatei.CaRP-Assigner.xlsx)__
+
+### Eingabedatei einlesen
+
+Das einlesen einer Eingabedatei ist sehr einfach. 
 
 ## Das Exportieren der Verteilung
 
