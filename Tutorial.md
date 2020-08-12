@@ -3,9 +3,9 @@
 [Erklärvideo](/juhu1705/CaRP/releases/download/v1.0.0/Tutorial.CaRP-Assigner.final.mp4)
 _Video ist für Version 1.0.0. Einige Funktionen wurden verlegt oder sind verändert worden._
 
-# Bedienungsanleitung des CaRP-Assigners
+# Bedienungshandbuch des CaRP-Assigners
 
-## Das Importieren von Daten
+## Daten importieren
 
 Das importieren von Daten ist über Tabellen in den Formaten ".xls" (Excel 97-2003-Arbeitsmappe), ".xlsx" (Excel-Arbeitsmappe) und ".csv" (Trennzeichen getrennt) möglich.
 
