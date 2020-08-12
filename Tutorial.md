@@ -41,7 +41,13 @@ __Information: Eine Beispieleingabedatei mit weiteren Erklärungen finden sie hi
 
 ### Eingabedatei einlesen
 
-Das einlesen einer Eingabedatei ist sehr einfach. 
+Das einlesen einer Eingabedatei ist sehr einfach. Im Fenster Eingabe finden sie oben einen "Suche" Knopf. Betätigen Sie diesen und wählen Sie in ihrem Explorer die einzulesende Datei einfach aus. Alternativ können Sie diese Datei auch über das weiße Textfelt rechts von dem "Suche" Knopf ziehen. Nach auswählen der einzulesenden Datei wird diese sofort automatisch geladen und ihnen in den nach Schülern und Kursen aufgeteilten Tabellen darunter angezeigt.
+
+Sollten Sie vorher bereits eine Eingabedatei eingelesen haben so können sie diese Daten über den Knopf "Leere Daten" löschen. Bitte beachten Sie hierbei, dass sie dann auch vor dem Start einer Berechnung die vorher berechneten Daten löschen müssen!
+
+## Eine Verteilung berechnen
+
+
 
 ## Das Exportieren der Verteilung
 
