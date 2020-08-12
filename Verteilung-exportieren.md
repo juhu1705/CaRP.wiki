@@ -1,1 +1,5 @@
-__Inhalt in kürze verfügbar__
+Die Verteilung kann in die oben bereits angegebenen Tabellenformate ".xls", ".xlsx" und ".csv" exportiert werden. Dabei werden die unter Einstellungen erklärten formatierungen bei der Ausgabe beachtet.
+
+Zunächst muss ein Ausgabepfad ausgewählt werden, in den die Datei exportiert wird. Betätigen Sie den Knopf "Suche" im Verteilungsfenster. Wählen sie dann den gewünschten Ausgabepfad aus. Dannach müssen Sie noch das gewünschte Dateiformat auswählen. Dies finden Sie in der gleichen Spalte ganz rechts. Wenn Sie ihren Ordner und ein Ausgabeformat ausgewählt haben, können Sie über den Knopf "Exportiere Verteilung" die Verteilung exportieren lassen.
+
+In dem Ordner finden Sie nun die Datei mit Zeitstempel im gewünschten Format, eine Logdatei und eine ".carp" Datei, die Sie mit dem CaRP - Assigner jederzeit wieder öffnen können.
