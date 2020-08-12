@@ -1,7 +1,7 @@
 # Erklärvideo
 
 [Erklärvideo](/juhu1705/CaRP/releases/download/v1.0.0/Tutorial.CaRP-Assigner.final.mp4)
-_Video ist für Version 1.0.0. Funktionen für neuere Versionen werden bald seperat erklärt._
+_Video ist für Version 1.0.0. Einige Funktionen wurden verlegt oder sind verändert worden._
 
 # Bedienungsanleitung des CaRP-Assigners
 
@@ -47,7 +47,7 @@ Sollten Sie vorher bereits eine Eingabedatei eingelesen haben so können sie die
 
 ## Eine Verteilung berechnen
 
-
+Um den Verteilungsprozess zu starten sind nur wenige Schritte notwendig. Im Fenster "Verteilung" finden sie unten links einen Knopf mit der Aufschrift "Derechne Verteilung". Drücken sie diesen und warten sie bis die Prozessleiste unten rechts vollständig durchgelaufen ist. Dies kann je nach Einstellungen einen Moment dauern. Nun wird ihnen im gleichen Fenster die beste Verteilung angezeigt. Sie können sich nun noch zwischen den fünf besten Verteilungen über die Knöpfe "Nächste" und "Vorherige" wechseln.
 
 ## Das Exportieren der Verteilung
 
