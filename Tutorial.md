@@ -1,7 +1,7 @@
 # Erklärvideo
 
 [Erklärvideo](/juhu1705/CaRP/releases/download/v1.0.0/Tutorial.CaRP-Assigner.final.mp4)
-_Video ist für Version 1.0.0. Einige Funktionen wurden verlegt oder sind verändert worden._
+_Dieses Video ist für die Version 1.0.0 des CaRP - Assigners erstellt worden. Für neuere Versionen benutzen sie bitte das schriftliche Tutorial._
 
 # Bedienungshandbuch des CaRP-Assigners
 
