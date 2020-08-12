@@ -58,7 +58,9 @@ Sollten Sie vorher bereits eine Eingabedatei eingelesen haben so können sie die
 
 ## Eine Verteilung berechnen
 
-Um den Verteilungsprozess zu starten sind nur wenige Schritte notwendig. Im Fenster "Verteilung" finden sie unten links einen Knopf mit der Aufschrift "Derechne Verteilung". Drücken sie diesen und warten sie bis die Prozessleiste unten rechts vollständig durchgelaufen ist. Dies kann je nach Einstellungen einen Moment dauern. Nun wird ihnen im gleichen Fenster die beste Verteilung angezeigt. Sie können sich nun noch zwischen den fünf besten Verteilungen über die Knöpfe "Nächste" und "Vorherige" wechseln.
+Um den Verteilungsprozess zu starten sind nur wenige Schritte notwendig. Im Fenster "Verteilung" finden sie unten links einen Knopf mit der Aufschrift "Berechne Verteilung". Drücken sie diesen und warten sie bis die Prozessleiste unten rechts vollständig durchgelaufen ist. Dies kann je nach Einstellungen einen Moment dauern. Nun wird ihnen im gleichen Fenster die beste Verteilung angezeigt. Sie können sich nun noch zwischen den fünf besten Verteilungen über die Knöpfe "Nächste" und "Vorherige" wechseln.
+
+Über den Knopf "Leere Berechnung" können alle Verteilungen aus dem Programm gelöscht werden.
 
 ## Das Exportieren der Verteilung
 
