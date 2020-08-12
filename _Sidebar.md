@@ -1,3 +1,5 @@
 # [CaRP - Assigner](https://github.com/juhu1705/CaRP/wiki)
 ## [Tutorial](https://github.com/juhu1705/CaRP/wiki/Tutorial)
+### [Daten importieren](https://github.com/juhu1705/CaRP/wiki/Das-Importieren-von-Daten)
+### [Verteilung exportieren](https://github.com/juhu1705/CaRP/wiki/Verteilung-exportieren)
 ## [Einstellungen](https://github.com/juhu1705/CaRP/wiki/Einstellungen)
