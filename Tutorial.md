@@ -7,7 +7,35 @@ _Video ist für Version 1.0.0. Funktionen für neuere Versionen werden bald sepe
 
 ## Das Importieren von Daten
 
-_Inhalt in Kürze verfügbar_
+Das importieren von Daten ist über Tabellen in den Formaten ".xls" (Excel 97-2003-Arbeitsmappe), ".xlsx" (Excel-Arbeitsmappe) und ".csv" (Trennzeichen getrennt) möglich.
+
+Diese Tabellen werden Zeilenweise von dem Programm ausgewehrtet. Dabei gibt entweder die Tabellenbenennung, oder die erste Spalte an, ob die Spalte als Schüler oder als Lehrer zu interpretieren ist.
+
+__Wichtig: Wird die Tabellenbennenung benutzt, so muss direkt in der ersten Spalte mit den Werten nach nachfolgender Reinfolge begonnen werden.__
+
+Schüler:
+Wird zunächst die [Schüler Kennzeichnung](https://github.com/juhu1705/CaRP/wiki/Einstellungen) genutzt werden die folgenden Werte als Schüler eingelesen. Dabei gilt folgende Reinfolge:
+
+Zeile 1: Kennzeichnung
+Zeile 2: Nachname
+Zeile 3: Vorname
+für alle folgenden Zeilen gilt folgendes:
+Zeile 4: Wunschfach
+Zeile 5: Wunschlehrer
+
+__Wichtig: Hier werden immer zwei Zeilen als eine Wunsch-Lehrer-Fachkombination gelesen. Es können beliebig viele Wunsch-Lehrer-Fachkombination angegeben werden. Zur Verteilung werden jedoch nur die hinterlegten Wunsch-Lehrer-Fachkombinationen genutzt, die von der Priorität erlaubt sind. Die Kombinationen werden Prioritätsaufsteigend eingelesen.__
+
+_Die maximal erlaubte Priorität können sie unter den Eingabeeinstellungen als Kursmaximum benannt finden und verändern._
+
+Wird zunächst die [Lehrer Kennzeichnung](https://github.com/juhu1705/CaRP/wiki/Einstellungen) genutzt werden die folgenden Werte als Lehrer eingelesen. Dabei gilt folgende Reinfolge:
+
+Zeile 1: Fach
+Zeile 2: Lehrer
+Zeile 3: Individuelle maximale Anzahl an Schülern für diesen Kurs.
+
+_Hinweis: Jeder Kurs der beim Einlesen der Schüler als Kurs eines Schülers angegeben wird, wird auch automatisch erstellt. Dabei entspricht die maximale Anzahl an Schülern für diesen Kurs dann der in den Einstellungen angegebenen maximalen Anzahl an Schülern. Es empfielt sich daher nur Kurse mit abweichender gewünschter maximaler Schüleranzahl auf diese weise anzugeben._
+
+__Information: Eine Beispieleingabedatei mit weiteren Erklärungen finden sie hier: [Beispieleingabedatei](https://github.com/juhu1705/CaRP/releases/download/v1.0.1/Beispieleingabedatei.CaRP-Assigner.xlsx)__
 
 ## Das Exportieren der Verteilung
 
