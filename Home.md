@@ -6,5 +6,7 @@ Das Programm verwendet einen randomisiert-heuristischen Algorithmus zur Zuweisun
 
 Dieses Programm wurde im Rahmen einer besonderen Lernleistung für die Luisenschule Mülheim an der Ruhr im Abschlussjahr 2019 / 2020 entwickelt.
 
+_Hinweis: Beim ausführen des Programmes kann unter Windows die Meldung "Der Computer wurde durch Windows geschützt" erscheinen. Wenn sie das Programm ausführen wollen klicken sie auf "Weitere Informationen" und dann unten auf den Knopf "Trotzdem ausführen"._
+
 
 
