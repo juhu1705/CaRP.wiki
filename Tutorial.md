@@ -71,10 +71,10 @@ Zunächst muss ein Ausgabepfad ausgewählt werden, in den die Datei exportiert w
 In dem Ordner finden Sie nun die Datei mit Zeitstempel im gewünschten Format, eine Logdatei und eine ".carp" Datei, die Sie mit dem CaRP - Assigner jederzeit wieder öffnen können.
 
 
-## Das Bearbeiten importierter Daten
+## Das Bearbeiten von Daten
 
-_Inhalt in Kürze verfügbar_
+Es ist auch möglich Daten im Programm selber zu verändern. Gehen sie in die Tabelle in der sie Änderungen vornemen wollen und wählen sie den zu ändernden Eintrag aus. Durch einen rechtsklick werden ihnen die möglichen Funktionen angezeigt. Alternativ finden sie diese im oberen Menu unter Bearbeiten. Füllen sie die Felder in der erscheinenden Oberfläche aus und drücken sie auf "Speichern". Die veränderten Daten werden in der aufgerufenden Liste nun angezeigt.
 
-## Das Bearbeiten verteilter Daten
+_Hinweis: Sollten die veränderten Daten nicht richtig angezeigt werden, lassen sie die Liste neu sortieren in dem sie auf eine der Tabellenüberschriften klicken._
 
-_Inhalt in Kürze verfügbar_
+__Wichtig: Die Daten werden immer nur in der Tabelle verändert, in der sie die Veränderung vornehmen!__
